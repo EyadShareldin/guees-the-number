@@ -1,0 +1,44 @@
+.div1 {text-align: center;
+color: rgb(68, 86, 38);
+/* margin-top: 100px; */
+
+padding-top: 100px;}
+/* width: 200px;
+height: 300px; */
+ 
+button{padding: 8px 5px;
+
+color:#445626;
+background-color: rgb(237, 199, 103);
+border: none;
+height: 10px; ;
+font-size: 15px;
+}
+body {
+
+    background: linear-gradient(135deg, #74b9ff, #0984e3);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    color: #2d3436;
+}
+.message {
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 16px;
+    min-height: 24px;
+}
+
+
+
+@media(max-width:1024px){
+h1{font-size: 32px;}
+button{width:80%;}
+p{font-size: 20px;}
+input{width:70%}
+#message{font-size: 18px;}
+}
